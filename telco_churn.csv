@@ -1,0 +1,1001 @@
+Tenure_Months,Monthly_Charges,Contract,Internet_Service,Tech_Support,Churn
+52,77.03956015465259,Two year,Fiber optic,No,No
+15,77.5826652261366,One year,No,No,No
+61,119.3919172803992,Month-to-month,DSL,Yes,Yes
+21,39.78731907081217,One year,No,No,No
+24,50.283000456475186,Month-to-month,No,No,No
+3,41.87932953330037,One year,Fiber optic,Yes,No
+22,20.0,Month-to-month,Fiber optic,Yes,No
+53,120.0,Month-to-month,Fiber optic,Yes,Yes
+2,32.754963071526326,Two year,DSL,No,No
+30,45.51083772835463,Month-to-month,DSL,No,No
+38,109.4729952484648,Two year,Fiber optic,Yes,No
+2,20.0,Month-to-month,Fiber optic,Yes,Yes
+64,92.69054707862144,One year,DSL,No,No
+60,27.609269639746678,One year,DSL,No,No
+21,107.40084209588761,One year,DSL,No,No
+33,20.0,Month-to-month,DSL,No,No
+58,20.0,Month-to-month,Fiber optic,Yes,No
+22,53.65233295123274,Month-to-month,DSL,No,No
+49,99.15468070518206,Month-to-month,Fiber optic,No,Yes
+59,69.0712524809028,One year,No,No,No
+42,59.92854781340287,Two year,No,No,No
+60,110.38132622394151,Two year,DSL,Yes,No
+15,120.0,One year,No,Yes,No
+62,90.16771853241316,One year,No,No,No
+62,51.3143649069615,One year,No,No,No
+47,57.45570897972184,Month-to-month,DSL,Yes,No
+62,31.346578607280257,Two year,DSL,Yes,No
+51,73.02452266762157,One year,No,No,No
+55,21.112210420710184,One year,Fiber optic,No,No
+64,86.55590965928502,Month-to-month,No,Yes,Yes
+3,120.0,Month-to-month,DSL,Yes,Yes
+51,91.5277473937915,Month-to-month,DSL,Yes,Yes
+7,55.92556839415196,Two year,DSL,Yes,No
+21,85.80812237895371,One year,No,Yes,No
+39,118.61600335497631,Month-to-month,Fiber optic,Yes,Yes
+18,117.11483905783416,Two year,DSL,No,No
+4,39.88726325309888,Month-to-month,DSL,Yes,Yes
+60,85.3088916874697,Month-to-month,No,Yes,Yes
+14,65.25695529789404,Month-to-month,Fiber optic,Yes,No
+9,94.1977974374106,One year,No,Yes,Yes
+53,81.50841861450313,Two year,DSL,No,No
+2,20.0,Month-to-month,Fiber optic,No,Yes
+60,59.55960741109483,Two year,Fiber optic,Yes,No
+71,75.95675088688876,Month-to-month,DSL,No,Yes
+44,26.96905098523463,Two year,Fiber optic,No,No
+8,87.43066029597956,One year,Fiber optic,No,Yes
+47,24.279542748189094,Two year,No,No,No
+35,46.04682857748839,Month-to-month,DSL,No,No
+36,110.23935759100404,Two year,DSL,No,No
+50,43.48666633407194,One year,DSL,Yes,No
+4,87.21900877605026,Month-to-month,DSL,Yes,Yes
+2,20.0,Two year,DSL,Yes,No
+6,120.0,Month-to-month,Fiber optic,Yes,Yes
+54,60.86339084538228,Two year,No,Yes,No
+4,72.85962420843157,Month-to-month,DSL,No,Yes
+54,75.37110389646895,One year,No,Yes,No
+63,88.22700592994076,One year,No,Yes,No
+18,24.42460051041469,Month-to-month,Fiber optic,No,No
+44,69.8399058749001,Month-to-month,DSL,No,No
+34,50.2369352265593,Month-to-month,Fiber optic,Yes,No
+62,20.0,Month-to-month,DSL,No,No
+14,99.61366600386131,Month-to-month,Fiber optic,No,Yes
+48,59.43481049201228,One year,No,No,No
+15,77.27561276837558,Month-to-month,DSL,No,Yes
+62,75.39536256184178,Month-to-month,No,Yes,No
+40,59.9544318287166,One year,No,No,No
+53,120.0,Month-to-month,Fiber optic,Yes,Yes
+24,68.58206042112973,Two year,DSL,Yes,No
+26,23.261430469699967,Two year,No,No,No
+60,57.98855919450046,One year,Fiber optic,No,No
+41,84.99212860336331,One year,DSL,No,No
+29,85.97785328111652,Two year,DSL,Yes,No
+15,37.36657194214715,Month-to-month,No,No,No
+45,97.88447522034309,Month-to-month,DSL,No,Yes
+65,20.0,Month-to-month,No,No,Yes
+71,104.32405607849255,One year,DSL,No,No
+9,30.41956332587783,Month-to-month,Fiber optic,No,Yes
+1,63.212643429739714,One year,No,Yes,No
+8,101.937060340801,Two year,No,No,Yes
+63,73.58817006661208,Two year,DSL,No,No
+11,94.5009555314071,One year,DSL,No,Yes
+8,88.55985879129797,Month-to-month,No,Yes,Yes
+35,108.58805840213803,Two year,DSL,No,Yes
+35,101.86629552741135,One year,Fiber optic,Yes,No
+33,56.387670743906746,Month-to-month,DSL,Yes,No
+5,88.98824901380395,Month-to-month,Fiber optic,No,Yes
+41,24.203444149067607,Two year,Fiber optic,No,No
+28,68.26285277986645,One year,Fiber optic,No,No
+7,94.55454203915619,Two year,Fiber optic,Yes,No
+12,74.01542962738,Two year,Fiber optic,Yes,No
+34,83.39919194551257,One year,DSL,Yes,No
+33,63.60182872102626,One year,Fiber optic,Yes,No
+48,103.87208312605428,Month-to-month,DSL,Yes,Yes
+23,67.58752678873022,Month-to-month,Fiber optic,Yes,No
+62,56.036494527878396,Month-to-month,No,No,Yes
+37,96.59552237707163,One year,Fiber optic,No,No
+44,27.845202329066204,One year,No,Yes,No
+35,85.03100030552035,Two year,Fiber optic,No,Yes
+65,38.72545377318584,Month-to-month,Fiber optic,No,Yes
+47,108.33780487714495,One year,Fiber optic,Yes,No
+3,62.169182402596135,One year,No,Yes,No
+1,74.04954162459066,One year,No,No,No
+5,82.37711189932368,One year,Fiber optic,Yes,No
+14,20.0,Month-to-month,DSL,Yes,No
+27,50.48245475329429,One year,Fiber optic,No,No
+9,101.30637727859661,Month-to-month,No,Yes,Yes
+15,96.03295072512665,Month-to-month,Fiber optic,No,Yes
+42,78.49096616185649,Month-to-month,No,No,Yes
+51,29.516092857234298,One year,No,No,No
+63,87.56510382575738,Two year,No,No,No
+52,91.40198770616337,One year,Fiber optic,No,No
+4,71.41051639371236,One year,No,Yes,No
+23,106.69512851774371,One year,No,Yes,No
+15,49.497046296096315,One year,Fiber optic,Yes,No
+43,54.70427267500075,Month-to-month,No,Yes,No
+29,20.0,Month-to-month,Fiber optic,No,No
+36,97.5948253044299,Month-to-month,No,No,Yes
+13,79.41585890410403,Month-to-month,DSL,Yes,No
+32,20.0,Month-to-month,DSL,No,Yes
+71,20.0,Month-to-month,No,Yes,No
+59,43.821081178869676,Month-to-month,DSL,Yes,Yes
+28,93.80973825941061,Two year,Fiber optic,Yes,No
+66,60.98918535734114,Month-to-month,DSL,No,No
+42,45.85639250019025,Month-to-month,No,No,No
+45,39.81652320749512,Month-to-month,No,No,No
+62,38.472641265154394,One year,Fiber optic,No,No
+57,20.0,Month-to-month,No,Yes,No
+6,33.778125050608764,Month-to-month,Fiber optic,No,Yes
+28,37.88265760968498,One year,DSL,No,No
+28,90.47869709371439,Month-to-month,DSL,No,Yes
+44,65.02830840560155,Month-to-month,Fiber optic,Yes,No
+30,45.23245470947617,Month-to-month,Fiber optic,Yes,No
+62,120.0,Month-to-month,No,No,Yes
+62,50.08309259360003,Month-to-month,DSL,No,Yes
+1,105.01308743150908,Month-to-month,Fiber optic,No,Yes
+27,118.63325673363147,Two year,DSL,No,No
+62,22.90118987027971,One year,Fiber optic,Yes,No
+3,72.21888892220704,One year,DSL,No,No
+70,54.47399047275328,Month-to-month,No,No,No
+27,52.03226810321993,Two year,DSL,No,No
+9,86.66130450420724,Month-to-month,DSL,Yes,Yes
+62,51.31388510730149,Month-to-month,DSL,Yes,No
+37,55.12092861020588,One year,DSL,No,No
+51,64.9565531312412,Month-to-month,DSL,No,No
+44,58.79802194870292,Month-to-month,No,No,Yes
+24,34.792893789636246,One year,Fiber optic,No,No
+59,93.87719514542422,Two year,DSL,No,Yes
+32,101.45592815522801,Month-to-month,No,Yes,Yes
+52,80.30855768605652,One year,DSL,Yes,No
+62,58.70342046933202,Two year,DSL,Yes,No
+58,48.843677910106564,Month-to-month,Fiber optic,No,No
+52,48.891398112206616,Month-to-month,DSL,Yes,No
+12,120.0,Month-to-month,No,Yes,Yes
+39,98.13514904699932,Month-to-month,No,Yes,Yes
+2,44.79669764249985,Month-to-month,Fiber optic,No,Yes
+3,74.94093482311422,Two year,DSL,No,No
+56,59.12394924701913,One year,No,Yes,No
+59,87.51401128468872,One year,DSL,No,No
+2,86.30497308368025,Month-to-month,DSL,Yes,Yes
+2,102.50828961716414,Two year,DSL,Yes,Yes
+54,44.483306240134134,Two year,Fiber optic,Yes,No
+1,73.14205895914391,Two year,DSL,Yes,No
+19,20.0,Month-to-month,No,No,Yes
+2,32.27979098713466,One year,DSL,No,No
+53,96.52302509677538,Month-to-month,No,No,Yes
+44,41.47948625784019,Month-to-month,DSL,No,Yes
+32,44.77273605856435,Month-to-month,No,Yes,Yes
+70,69.75165776349851,One year,No,No,No
+32,90.84283092539619,One year,DSL,Yes,No
+68,38.17519612497711,Month-to-month,DSL,No,No
+55,20.0,Month-to-month,No,No,No
+56,43.89330273569465,Month-to-month,Fiber optic,No,No
+17,106.16884233858511,Month-to-month,DSL,Yes,Yes
+38,80.29405153050621,Month-to-month,Fiber optic,Yes,Yes
+24,109.7162441136164,Month-to-month,DSL,Yes,Yes
+69,36.04551573601913,One year,DSL,Yes,No
+70,20.818111970078313,Month-to-month,DSL,No,Yes
+11,83.87645657942622,Month-to-month,DSL,Yes,Yes
+16,77.20068213055139,Month-to-month,Fiber optic,Yes,No
+59,79.16662961131775,Two year,DSL,No,No
+70,97.98989927951703,One year,No,No,No
+3,82.6505477173678,One year,No,Yes,No
+20,82.16852779421137,Month-to-month,Fiber optic,No,Yes
+59,91.45021041403422,One year,DSL,Yes,No
+36,85.07249896561082,Month-to-month,No,No,Yes
+19,95.72337795152217,One year,Fiber optic,Yes,No
+67,100.25562474335746,Two year,DSL,Yes,Yes
+19,115.95066403722745,One year,No,Yes,No
+20,50.52426025288962,Two year,No,Yes,No
+71,84.41686322232242,One year,Fiber optic,Yes,No
+52,58.8902989420811,Month-to-month,DSL,No,No
+33,44.993230381622,Two year,DSL,Yes,No
+40,49.31379036758902,Month-to-month,No,Yes,No
+39,84.84866552684576,One year,No,Yes,No
+1,82.54757664358002,Month-to-month,No,Yes,Yes
+11,82.0123608771531,Month-to-month,DSL,Yes,Yes
+57,63.228590572920005,Month-to-month,Fiber optic,No,Yes
+50,70.10244253535231,Month-to-month,Fiber optic,No,Yes
+23,94.53258087628149,Month-to-month,DSL,Yes,Yes
+31,25.318208210520815,One year,Fiber optic,No,No
+42,70.73926295285753,Month-to-month,No,Yes,No
+7,72.6986844438037,Month-to-month,Fiber optic,No,Yes
+16,92.59912807232948,One year,Fiber optic,No,No
+60,29.492547641715248,Month-to-month,Fiber optic,Yes,Yes
+2,114.85401236552235,One year,No,No,Yes
+1,76.4089127328553,One year,DSL,No,No
+48,77.9974164008481,Two year,No,Yes,No
+12,57.958607280033206,One year,DSL,Yes,No
+69,86.14067064390531,Month-to-month,DSL,No,Yes
+37,71.43862150849317,One year,DSL,No,No
+32,106.26945832319397,Month-to-month,Fiber optic,No,Yes
+9,26.755172558091544,Month-to-month,Fiber optic,Yes,Yes
+19,75.26637489671523,One year,DSL,No,No
+48,82.25537045132279,Month-to-month,DSL,No,Yes
+3,64.40882816910725,One year,Fiber optic,No,No
+20,57.860025300788614,Two year,No,Yes,No
+24,59.11128163093878,Two year,DSL,Yes,No
+54,75.23917808103484,Two year,No,Yes,No
+33,20.0,Month-to-month,Fiber optic,Yes,No
+24,98.95044883189689,Month-to-month,DSL,No,Yes
+36,55.59604396912448,One year,No,Yes,No
+38,73.83408092100348,Month-to-month,No,No,No
+25,81.01306800364202,One year,No,No,No
+18,54.22583838061129,One year,Fiber optic,No,No
+66,66.06884779003012,One year,Fiber optic,No,No
+54,20.0,Month-to-month,No,Yes,No
+35,91.96370821999216,Month-to-month,No,Yes,Yes
+61,102.40207000966494,Month-to-month,Fiber optic,Yes,Yes
+41,20.0,Month-to-month,No,Yes,No
+33,57.805213699112144,Two year,No,Yes,No
+68,33.10391865277556,Month-to-month,Fiber optic,No,No
+33,64.66779035537782,Month-to-month,No,Yes,No
+14,89.45909004162883,Month-to-month,No,Yes,Yes
+21,99.61926697769876,One year,No,Yes,No
+48,103.65559568280545,One year,Fiber optic,Yes,No
+20,109.31631474076639,Month-to-month,No,No,Yes
+8,63.32761664633303,Month-to-month,Fiber optic,No,Yes
+7,35.591241137996825,Month-to-month,Fiber optic,No,Yes
+67,66.56229099076094,Month-to-month,DSL,No,No
+17,88.99802506910729,One year,DSL,No,No
+33,33.18220657237428,One year,No,Yes,No
+48,119.80410860344726,Month-to-month,Fiber optic,No,Yes
+59,96.93665616281025,Month-to-month,DSL,No,Yes
+22,63.80298494706013,Two year,No,No,No
+30,48.67384208766276,Month-to-month,DSL,Yes,No
+38,49.92636756662071,One year,DSL,Yes,No
+51,72.22618641400466,Month-to-month,Fiber optic,No,Yes
+54,63.11792191808943,Month-to-month,Fiber optic,Yes,No
+8,98.51508265847875,Month-to-month,DSL,Yes,Yes
+27,59.71072515092113,One year,DSL,No,No
+27,85.16505431834473,Two year,Fiber optic,Yes,No
+21,69.1322534747539,Month-to-month,No,Yes,No
+30,78.09008072191213,Month-to-month,Fiber optic,Yes,No
+28,63.09830693210852,Month-to-month,DSL,No,No
+64,91.23146623748862,Month-to-month,No,No,Yes
+69,91.67620240870231,Month-to-month,DSL,No,Yes
+61,83.79787077466433,Month-to-month,No,Yes,Yes
+48,88.22542981448512,One year,DSL,No,No
+19,41.66893667370842,Month-to-month,No,Yes,No
+4,79.69737288726938,Month-to-month,No,Yes,Yes
+35,107.476053024626,Two year,DSL,Yes,No
+64,84.74213701058493,Month-to-month,No,No,Yes
+49,39.0784749159543,Two year,Fiber optic,No,No
+17,68.50700471052745,Month-to-month,DSL,No,No
+44,81.24933815019126,Two year,Fiber optic,No,No
+30,47.278014493050726,One year,DSL,Yes,No
+46,29.25186409829942,Two year,No,No,No
+6,60.51706394690419,Two year,No,Yes,No
+37,47.775027760968925,Month-to-month,No,No,Yes
+24,69.57132905830093,Two year,DSL,No,No
+46,22.25786057511135,Month-to-month,Fiber optic,No,Yes
+53,86.94103187608468,Month-to-month,Fiber optic,Yes,Yes
+60,50.96184894119929,Month-to-month,DSL,Yes,No
+63,99.87256710044068,One year,DSL,Yes,No
+32,61.693034806108656,Month-to-month,Fiber optic,Yes,No
+33,69.23832860846538,One year,Fiber optic,Yes,No
+67,64.80895363909246,One year,Fiber optic,No,No
+18,49.35520929699182,One year,Fiber optic,Yes,No
+25,120.0,Two year,DSL,Yes,No
+54,55.12401465978146,Month-to-month,DSL,Yes,No
+58,100.7056456739698,Month-to-month,No,Yes,Yes
+67,37.19113161809815,Month-to-month,Fiber optic,No,No
+46,81.16394173279483,Month-to-month,No,Yes,No
+24,84.36616491795507,Month-to-month,DSL,No,Yes
+32,69.27469068705611,Month-to-month,DSL,No,Yes
+47,52.8698584108128,Month-to-month,No,No,Yes
+23,62.10034292158108,Two year,Fiber optic,Yes,No
+66,57.90131494080639,One year,Fiber optic,No,No
+27,120.0,Month-to-month,Fiber optic,Yes,Yes
+2,69.32190731665541,One year,Fiber optic,Yes,No
+17,85.74666335991851,Month-to-month,No,Yes,Yes
+33,120.0,Month-to-month,No,Yes,Yes
+9,43.710439960774565,One year,DSL,Yes,No
+43,71.12980699503814,Month-to-month,Fiber optic,No,Yes
+48,61.92441604955833,Month-to-month,Fiber optic,No,Yes
+39,67.41584663549908,Two year,Fiber optic,Yes,No
+42,64.62964098647544,Two year,No,No,No
+26,48.04368743109349,One year,Fiber optic,Yes,No
+50,75.86230854989898,One year,No,No,No
+25,38.121016677516955,One year,Fiber optic,No,No
+24,99.66648211927054,Month-to-month,Fiber optic,No,Yes
+13,88.69929419963812,Month-to-month,DSL,No,Yes
+60,55.196115509079526,Month-to-month,Fiber optic,No,No
+7,56.650500358784214,Month-to-month,Fiber optic,Yes,Yes
+57,78.26531687044759,One year,DSL,Yes,No
+36,46.043640531814525,Month-to-month,No,No,Yes
+45,120.0,Two year,No,Yes,No
+20,80.73777186075306,Two year,Fiber optic,No,No
+65,81.79789454151033,One year,No,Yes,No
+8,90.44335241071857,One year,Fiber optic,No,Yes
+16,52.616101777897896,Two year,DSL,No,No
+14,102.67029945354321,Month-to-month,DSL,No,Yes
+15,73.43600098646392,One year,Fiber optic,Yes,No
+66,98.50436412996496,Month-to-month,DSL,Yes,Yes
+32,64.06140620295008,One year,DSL,No,No
+63,109.51834680193556,Month-to-month,Fiber optic,No,Yes
+51,82.0403088107437,Two year,Fiber optic,Yes,No
+25,120.0,Two year,DSL,Yes,No
+58,58.9143514953331,Month-to-month,No,Yes,No
+63,76.13648188272236,Month-to-month,No,Yes,No
+62,39.052712593895265,Two year,Fiber optic,Yes,No
+22,54.12105287361341,Month-to-month,Fiber optic,No,No
+58,88.56059643543716,Two year,No,Yes,No
+58,103.87973312618502,One year,DSL,No,No
+49,120.0,Month-to-month,No,No,Yes
+52,67.10113280130338,Month-to-month,No,Yes,Yes
+42,42.00359777063207,Month-to-month,No,Yes,No
+70,92.59977281131724,One year,No,No,No
+15,36.16518338496082,Month-to-month,Fiber optic,Yes,No
+54,86.9283216408021,One year,Fiber optic,No,Yes
+60,54.932328514176284,Month-to-month,DSL,Yes,No
+8,76.3478491114118,One year,DSL,Yes,No
+53,102.73138306494002,Two year,DSL,Yes,No
+60,66.67799712757912,Two year,DSL,No,No
+5,97.98637252985864,Month-to-month,No,Yes,Yes
+68,96.19475645857446,Two year,Fiber optic,No,No
+6,20.0,One year,Fiber optic,Yes,No
+47,42.95197761893283,One year,DSL,No,No
+55,23.14579415813585,Two year,DSL,Yes,No
+40,120.0,Month-to-month,No,No,Yes
+52,66.8382422368802,Month-to-month,No,No,Yes
+16,120.0,Two year,DSL,No,No
+13,21.011431583740496,Month-to-month,Fiber optic,No,Yes
+30,52.81694726354422,Two year,Fiber optic,No,No
+19,94.01494725297917,Two year,Fiber optic,No,No
+17,75.37823813280052,Month-to-month,DSL,Yes,No
+63,85.98579678440376,Two year,Fiber optic,No,No
+19,32.38575298620229,Month-to-month,No,No,No
+58,111.30410478636789,One year,No,No,No
+55,93.31048287271867,One year,DSL,Yes,No
+62,82.0487651647442,Two year,No,Yes,No
+23,49.43169156754577,Month-to-month,DSL,Yes,Yes
+9,79.71400382817836,Month-to-month,Fiber optic,No,Yes
+12,61.25530063019529,One year,Fiber optic,Yes,No
+1,20.485263698867143,One year,Fiber optic,Yes,No
+58,68.48731444835536,One year,No,No,No
+1,65.29808805332422,Month-to-month,DSL,No,Yes
+34,101.8720452962536,Month-to-month,Fiber optic,Yes,Yes
+48,20.0,Month-to-month,DSL,No,No
+1,77.05599486564103,Two year,Fiber optic,No,No
+16,35.33295855682848,Month-to-month,No,No,No
+61,79.57670026586639,Month-to-month,No,No,Yes
+64,81.22840166731918,Two year,DSL,Yes,No
+63,67.39465668609425,Month-to-month,No,No,No
+69,94.21879374433253,Two year,No,Yes,No
+22,32.62701822700903,One year,DSL,Yes,No
+67,103.231613508451,Two year,Fiber optic,Yes,No
+26,48.75763401417576,Month-to-month,No,Yes,Yes
+16,23.32304048530313,Month-to-month,DSL,No,Yes
+51,61.82812088500573,One year,No,No,No
+57,20.0,Two year,No,No,No
+29,77.62521676738606,One year,No,Yes,No
+69,62.22248672259323,Month-to-month,No,Yes,Yes
+47,107.01060764128107,One year,DSL,Yes,No
+62,89.46772631520986,One year,DSL,No,No
+69,28.240109884359697,One year,DSL,Yes,No
+16,44.84837526646344,One year,No,No,No
+48,85.61993261602628,Two year,No,No,No
+39,95.41237029955104,One year,No,No,No
+33,106.6750274466064,Month-to-month,DSL,No,Yes
+23,106.43527855916045,Month-to-month,No,Yes,Yes
+10,67.31432169256283,Month-to-month,Fiber optic,No,Yes
+69,80.87966866753507,Month-to-month,No,Yes,Yes
+34,108.96215511831389,Month-to-month,Fiber optic,No,Yes
+52,60.900746141921545,Month-to-month,No,Yes,No
+10,81.3917856082037,Month-to-month,DSL,Yes,Yes
+19,60.19357660961045,Month-to-month,No,No,Yes
+58,53.47155656603719,Two year,Fiber optic,No,No
+1,71.4515535485741,Two year,Fiber optic,No,No
+69,49.37369645981226,Month-to-month,No,Yes,Yes
+4,66.07252081690753,Two year,Fiber optic,No,No
+16,38.95135406403602,One year,Fiber optic,No,No
+24,64.30016838452862,Month-to-month,DSL,Yes,No
+2,83.45170880847584,Month-to-month,No,No,Yes
+32,52.337093913796124,One year,No,Yes,No
+24,70.27875257592738,One year,No,No,No
+12,74.18027780863792,One year,Fiber optic,Yes,No
+50,83.57604675464005,Month-to-month,No,Yes,Yes
+35,65.99260476084352,Month-to-month,No,No,Yes
+33,102.57599025603417,Month-to-month,DSL,Yes,No
+33,20.0,Month-to-month,DSL,No,Yes
+61,120.0,Month-to-month,DSL,No,Yes
+51,43.8659870788745,Month-to-month,Fiber optic,Yes,No
+43,82.10170070062233,Two year,No,No,No
+12,41.84596269382454,Two year,DSL,Yes,No
+67,89.32804478527905,Month-to-month,DSL,Yes,Yes
+65,78.29707457784784,Two year,DSL,Yes,No
+33,50.47859387964731,Month-to-month,No,Yes,No
+40,102.19262036230938,Month-to-month,No,Yes,Yes
+43,65.08117361194236,Month-to-month,No,Yes,No
+44,86.41647814171012,One year,Fiber optic,Yes,No
+29,42.48520584411892,Two year,Fiber optic,Yes,No
+13,69.0733709328526,One year,DSL,No,No
+12,120.0,Month-to-month,No,No,Yes
+46,98.8889658734239,One year,DSL,Yes,No
+2,79.22862266353155,Month-to-month,No,No,Yes
+35,56.53237517170612,Two year,No,No,No
+8,72.02495607625026,One year,No,No,No
+26,75.92697970517146,Month-to-month,Fiber optic,No,Yes
+34,83.47685304759236,One year,Fiber optic,No,Yes
+7,37.70018475467003,One year,No,No,No
+68,90.05223882827096,Month-to-month,DSL,Yes,Yes
+58,37.31220705116042,One year,No,No,No
+29,118.93377556845616,Month-to-month,No,No,Yes
+36,46.85115032749365,One year,DSL,No,No
+21,78.89884959028527,Two year,No,No,No
+36,100.15427719834054,Two year,DSL,Yes,No
+10,62.42859869606651,One year,Fiber optic,Yes,No
+24,80.21800057299575,One year,Fiber optic,Yes,No
+64,113.05544647570156,Month-to-month,DSL,Yes,Yes
+49,86.93208963679798,One year,Fiber optic,No,No
+36,80.66651889023058,Month-to-month,Fiber optic,Yes,Yes
+24,20.0,Month-to-month,DSL,Yes,No
+23,41.988332417793316,Month-to-month,Fiber optic,Yes,No
+62,101.40760382950036,Month-to-month,No,Yes,Yes
+37,87.09850916024146,One year,No,No,No
+12,91.64398821355223,Month-to-month,DSL,Yes,Yes
+55,89.06190796644691,One year,Fiber optic,No,No
+13,108.69269585126122,Month-to-month,No,Yes,Yes
+23,62.15800225134632,Month-to-month,No,No,No
+30,73.61499876367903,One year,Fiber optic,No,No
+17,39.13977000612748,Month-to-month,Fiber optic,Yes,No
+62,31.659322496908715,Month-to-month,No,Yes,No
+13,20.687778532358273,One year,No,Yes,No
+59,43.445095030004566,Month-to-month,DSL,Yes,No
+19,116.57685446468926,Two year,DSL,No,Yes
+49,23.418187965518868,Month-to-month,No,No,Yes
+12,60.89392043268406,Month-to-month,DSL,Yes,No
+61,31.205640290615264,One year,No,Yes,No
+19,51.970781109899164,Month-to-month,No,No,Yes
+9,75.09081377056059,Month-to-month,DSL,Yes,Yes
+71,48.996523803849755,Month-to-month,DSL,No,No
+28,102.68994595049384,Month-to-month,Fiber optic,Yes,Yes
+52,116.01934362548701,Two year,Fiber optic,No,No
+16,20.0,Month-to-month,Fiber optic,No,Yes
+69,49.51023008946632,One year,No,No,No
+12,71.77426366817268,Two year,DSL,No,No
+25,103.78351078046143,Month-to-month,No,No,Yes
+52,56.37267174540213,Two year,DSL,Yes,No
+53,69.4019381426257,Month-to-month,No,No,No
+23,35.29767324844154,Two year,Fiber optic,Yes,No
+16,24.016124432129637,Month-to-month,Fiber optic,No,Yes
+57,113.361540687488,One year,Fiber optic,No,No
+39,20.0,Month-to-month,No,Yes,No
+53,120.0,Month-to-month,DSL,Yes,Yes
+42,91.75454198145225,One year,DSL,Yes,No
+58,90.39919226550268,One year,Fiber optic,Yes,No
+39,87.2640600248329,Month-to-month,Fiber optic,No,Yes
+14,62.41942935997108,Month-to-month,Fiber optic,Yes,No
+5,81.76253589102608,One year,Fiber optic,No,Yes
+35,64.33309936646575,One year,DSL,Yes,No
+18,86.59219829321438,Two year,No,Yes,No
+9,68.98940419273852,One year,No,No,No
+58,41.489554506947954,Two year,No,No,No
+17,43.882821512147316,One year,No,Yes,No
+7,40.4718287412249,Month-to-month,Fiber optic,No,Yes
+46,99.12702195802929,Month-to-month,Fiber optic,No,Yes
+13,51.47660162622705,One year,Fiber optic,No,No
+40,20.0,One year,No,No,No
+42,81.90515997546416,Month-to-month,Fiber optic,No,Yes
+9,115.43552687768744,Month-to-month,Fiber optic,No,Yes
+50,93.1924956753258,Two year,DSL,No,Yes
+27,51.90029304334863,One year,DSL,No,No
+66,22.395648532147327,Month-to-month,Fiber optic,Yes,No
+5,65.97195689927469,Month-to-month,DSL,No,Yes
+29,65.22328365709869,Month-to-month,DSL,Yes,No
+37,40.92401169058702,Month-to-month,Fiber optic,No,No
+38,86.53111906727612,Month-to-month,Fiber optic,No,Yes
+8,120.0,Month-to-month,Fiber optic,No,Yes
+65,76.66848152374853,One year,Fiber optic,No,No
+17,74.81428620996537,Month-to-month,No,Yes,No
+71,41.88315853498532,Two year,No,Yes,No
+45,111.92244109181117,Two year,Fiber optic,No,No
+4,67.7456749956995,Month-to-month,DSL,Yes,Yes
+36,52.63110234417488,One year,Fiber optic,No,No
+70,71.91065180954848,Month-to-month,Fiber optic,No,No
+31,84.15883999739827,Two year,DSL,Yes,No
+19,74.17646225934709,Month-to-month,No,Yes,No
+61,106.18460187011775,One year,Fiber optic,No,No
+54,81.51914657640587,One year,Fiber optic,No,No
+39,61.48174567352395,Month-to-month,No,Yes,No
+19,82.0357664898067,Month-to-month,No,No,Yes
+39,84.98911303377872,One year,DSL,Yes,No
+67,31.10872242208474,One year,No,No,No
+45,104.48259184791144,Month-to-month,No,No,Yes
+13,60.97287941915923,One year,No,Yes,No
+58,61.7403032948371,Month-to-month,DSL,Yes,Yes
+20,92.54127961227837,One year,No,Yes,No
+61,92.41495672778744,Month-to-month,No,No,Yes
+39,48.97504963401743,Two year,DSL,No,No
+1,94.08704854437059,Month-to-month,No,No,Yes
+3,53.18655545531428,Month-to-month,No,No,Yes
+62,120.0,Month-to-month,DSL,Yes,Yes
+63,45.15418056202709,Month-to-month,Fiber optic,No,No
+25,77.1843238511769,One year,DSL,No,No
+56,46.539470892771774,Month-to-month,No,No,Yes
+33,120.0,Two year,No,Yes,No
+38,32.86537167738652,Month-to-month,No,No,Yes
+6,85.73088241758731,Month-to-month,DSL,No,Yes
+58,47.95268756566601,Month-to-month,No,Yes,No
+44,59.37677075656039,Month-to-month,No,No,No
+45,83.60613501235528,Month-to-month,DSL,No,Yes
+32,106.73753312878429,Month-to-month,Fiber optic,Yes,Yes
+45,118.70189686897137,Month-to-month,Fiber optic,No,Yes
+61,23.891561199210386,Month-to-month,No,No,No
+47,78.03253673093387,One year,DSL,No,No
+21,113.78480810150565,One year,No,Yes,No
+36,20.0,Month-to-month,DSL,No,Yes
+19,79.43150482164542,Month-to-month,DSL,No,Yes
+20,69.93748607739448,Two year,Fiber optic,Yes,No
+57,82.43625443139365,One year,Fiber optic,Yes,No
+18,46.83087924020574,One year,DSL,No,No
+47,26.931435153596794,Month-to-month,No,No,Yes
+49,20.0,One year,Fiber optic,No,No
+14,99.29151860386308,One year,No,No,No
+15,103.12147409450061,One year,Fiber optic,Yes,No
+31,79.08056046987957,Two year,Fiber optic,No,No
+1,53.975549509357094,Month-to-month,No,Yes,Yes
+54,21.30862319602764,Month-to-month,Fiber optic,Yes,No
+3,86.90036387515072,One year,Fiber optic,No,No
+16,36.97662151489945,Two year,No,No,No
+57,48.66104125718387,Month-to-month,Fiber optic,Yes,No
+12,52.40307761311844,Month-to-month,Fiber optic,Yes,No
+16,64.07394322909096,Month-to-month,Fiber optic,No,Yes
+24,47.22878658374055,Month-to-month,No,Yes,No
+28,71.00376312976908,One year,DSL,No,No
+8,51.34545098480826,One year,No,No,No
+36,91.04119194517668,Month-to-month,DSL,Yes,Yes
+8,100.9318874196416,Month-to-month,Fiber optic,Yes,Yes
+58,73.25628028085315,Month-to-month,DSL,No,Yes
+60,83.87879006143308,Month-to-month,No,Yes,Yes
+50,120.0,One year,No,No,No
+28,34.821902294160516,Two year,Fiber optic,No,No
+41,32.99595696159683,Two year,DSL,No,No
+64,90.84993702330624,Month-to-month,Fiber optic,Yes,Yes
+27,120.0,Two year,Fiber optic,No,Yes
+63,62.18504314183832,One year,No,No,No
+17,120.0,One year,DSL,No,No
+33,72.89301156380469,Month-to-month,DSL,No,No
+29,49.57338153882755,Month-to-month,DSL,No,Yes
+13,40.2792283408689,Month-to-month,DSL,No,No
+46,88.88240754660363,Month-to-month,Fiber optic,No,Yes
+35,42.5512279665191,Month-to-month,Fiber optic,No,No
+6,72.43830528301083,Month-to-month,No,No,Yes
+69,117.50395076152282,Month-to-month,Fiber optic,No,Yes
+47,60.79658821385888,One year,Fiber optic,No,No
+25,109.42028423931697,Month-to-month,No,Yes,Yes
+66,33.5636953082078,Month-to-month,No,No,Yes
+10,53.982726960496,Two year,No,No,No
+56,27.785679213552505,Two year,Fiber optic,No,No
+30,72.18990267920073,One year,Fiber optic,Yes,No
+5,93.40234539149749,Two year,No,No,Yes
+33,72.25561262818559,One year,No,Yes,No
+65,106.81150179910455,Two year,No,No,No
+18,47.5246227811261,Month-to-month,Fiber optic,No,No
+49,76.76028261067202,Month-to-month,Fiber optic,Yes,No
+11,54.17592029158431,Month-to-month,DSL,No,Yes
+26,80.85029756270966,Month-to-month,Fiber optic,Yes,Yes
+63,85.11208138637278,Month-to-month,Fiber optic,Yes,Yes
+59,87.47187879952187,One year,Fiber optic,No,No
+27,37.88216985293194,One year,No,No,No
+49,43.30761694640294,One year,Fiber optic,No,No
+33,48.87136875426433,Month-to-month,No,No,No
+1,62.833577564002084,Two year,DSL,Yes,No
+21,72.61559212619291,One year,DSL,Yes,No
+55,91.24267365570029,Month-to-month,No,No,Yes
+6,44.55703901982305,One year,No,Yes,No
+69,21.969421068947433,Month-to-month,No,Yes,No
+5,120.0,Month-to-month,Fiber optic,No,Yes
+3,36.0564093804271,Two year,DSL,Yes,No
+53,95.08971168986653,Month-to-month,No,Yes,Yes
+23,70.93800631746024,Month-to-month,Fiber optic,No,No
+53,77.53916922419141,Two year,DSL,Yes,No
+37,69.95348482492292,One year,Fiber optic,No,No
+17,58.45474354158623,Month-to-month,DSL,Yes,No
+1,83.91916848770377,Month-to-month,Fiber optic,No,Yes
+51,56.84238381228113,Month-to-month,DSL,Yes,No
+45,104.98908241710369,One year,DSL,Yes,No
+4,87.05323018768463,Month-to-month,Fiber optic,No,Yes
+62,87.98782339844482,Month-to-month,No,No,Yes
+65,54.786308198302294,Two year,DSL,No,No
+32,62.909357887330124,One year,No,No,No
+34,34.36261574073805,Month-to-month,Fiber optic,Yes,Yes
+39,59.40951829823313,One year,No,Yes,No
+26,38.902722509311076,One year,No,Yes,No
+34,109.39205546766145,Month-to-month,No,No,Yes
+54,71.51607446782019,Month-to-month,No,Yes,No
+3,75.11491705121293,Two year,No,Yes,No
+50,63.24560417949936,Month-to-month,DSL,No,Yes
+12,75.92736766154223,One year,DSL,No,No
+65,120.0,Month-to-month,DSL,Yes,Yes
+54,60.995791468225256,Month-to-month,Fiber optic,No,Yes
+5,50.48760895870019,Month-to-month,No,Yes,No
+57,85.89079398716328,Month-to-month,DSL,Yes,Yes
+17,20.0,Month-to-month,Fiber optic,No,Yes
+47,71.91870360732798,Month-to-month,DSL,Yes,No
+23,58.848612901212974,Two year,DSL,No,No
+14,40.23060201891717,Two year,No,No,No
+66,85.232730109345,One year,Fiber optic,Yes,No
+51,71.61965255337378,Two year,No,Yes,No
+38,20.0,Month-to-month,No,Yes,No
+64,50.604114364226874,Two year,DSL,No,No
+38,20.0,Month-to-month,No,Yes,No
+50,78.7980794240051,Two year,Fiber optic,No,No
+30,78.49898255320471,Two year,No,No,No
+51,46.2015431849898,One year,No,Yes,No
+63,86.2033813504938,Two year,No,No,No
+52,31.52504136635433,One year,DSL,Yes,No
+38,41.00448922195021,Month-to-month,Fiber optic,Yes,No
+30,82.51571393147692,Month-to-month,DSL,Yes,Yes
+51,49.339997351111705,One year,DSL,Yes,No
+5,68.12029131392666,Month-to-month,DSL,Yes,Yes
+29,53.09052917720972,One year,DSL,Yes,No
+4,57.672065311024475,Two year,DSL,Yes,No
+10,58.98327352135021,Month-to-month,Fiber optic,No,Yes
+56,48.79729728345467,One year,No,Yes,No
+17,79.07349143080373,Two year,DSL,No,No
+17,51.16214539738152,Two year,DSL,No,No
+69,70.47060141386807,Two year,Fiber optic,No,No
+34,48.138049558767904,One year,Fiber optic,Yes,No
+6,23.971041208466247,Two year,No,No,No
+53,97.37305747777499,One year,Fiber optic,No,No
+66,84.98580955286225,Month-to-month,No,Yes,Yes
+43,120.0,Month-to-month,DSL,Yes,Yes
+23,38.680814800052254,One year,DSL,No,No
+55,63.73118538003908,Month-to-month,No,Yes,No
+16,66.14477557432582,One year,Fiber optic,Yes,No
+8,99.68108314846394,One year,No,Yes,Yes
+4,54.78676317602175,Month-to-month,Fiber optic,Yes,Yes
+4,34.868744374724365,One year,DSL,No,No
+56,106.23427925383007,One year,Fiber optic,Yes,No
+25,60.50049912216316,Month-to-month,No,Yes,No
+67,96.35930529178128,Month-to-month,No,Yes,Yes
+67,92.86595202376634,Month-to-month,DSL,No,Yes
+27,69.10328578293101,Month-to-month,Fiber optic,No,No
+32,64.77058884895756,Two year,Fiber optic,Yes,No
+50,58.25305581010586,Month-to-month,Fiber optic,Yes,No
+61,69.54420613690031,One year,DSL,No,No
+51,95.89300678511893,Month-to-month,Fiber optic,Yes,Yes
+19,46.10679456821262,Month-to-month,No,Yes,No
+21,73.26536890627361,Two year,Fiber optic,No,No
+5,36.44105715403577,One year,DSL,Yes,No
+42,40.176813008734214,Month-to-month,Fiber optic,Yes,No
+61,69.07183008533127,Month-to-month,Fiber optic,No,No
+22,20.0,Month-to-month,No,No,No
+21,120.0,Month-to-month,Fiber optic,Yes,Yes
+70,34.20820135269291,One year,No,No,No
+1,68.79734462030339,Month-to-month,No,Yes,Yes
+5,105.04653165450594,Month-to-month,DSL,Yes,Yes
+12,44.11283983748505,Month-to-month,No,Yes,No
+46,20.0,Two year,No,No,No
+34,56.65162719625985,Two year,DSL,No,No
+49,43.75538859771643,Month-to-month,No,Yes,No
+45,20.0,One year,DSL,Yes,No
+27,78.54669677716596,Month-to-month,Fiber optic,No,Yes
+26,76.21281586698855,Month-to-month,DSL,No,No
+47,104.26979363615055,One year,No,No,No
+56,36.37532903438838,Two year,DSL,Yes,No
+63,22.025905406589615,Two year,No,No,No
+48,57.798307508602484,One year,Fiber optic,No,No
+61,67.34972022972715,Month-to-month,DSL,Yes,Yes
+26,97.6404880895949,One year,Fiber optic,Yes,No
+36,112.31704015015475,Month-to-month,No,Yes,Yes
+1,106.4343740172204,One year,No,No,No
+8,78.29631000678,Month-to-month,Fiber optic,Yes,Yes
+52,93.98497760512444,One year,DSL,Yes,No
+47,50.78519695692447,Month-to-month,DSL,Yes,No
+56,75.05185577425739,Month-to-month,No,Yes,No
+14,34.26129582136581,Two year,Fiber optic,No,No
+28,71.88056190660619,Month-to-month,Fiber optic,Yes,No
+2,72.65940092194037,One year,DSL,No,No
+26,120.0,Month-to-month,DSL,No,Yes
+14,63.1305141552926,Month-to-month,DSL,No,Yes
+59,72.70128512959859,Month-to-month,Fiber optic,Yes,Yes
+56,77.10884247136129,Month-to-month,DSL,No,Yes
+7,56.3553905233464,Two year,DSL,Yes,No
+3,45.925218003650585,Month-to-month,No,Yes,Yes
+23,108.96433974541156,Two year,DSL,Yes,No
+18,40.57247671119107,One year,DSL,No,No
+38,30.162457849381802,Month-to-month,Fiber optic,Yes,No
+15,90.40796137886441,One year,Fiber optic,Yes,No
+64,104.73444526072029,One year,No,Yes,No
+28,56.45771027198083,One year,DSL,No,No
+39,56.91839537050361,Month-to-month,No,No,No
+57,78.4763057832038,Month-to-month,Fiber optic,No,No
+17,48.764419697704504,Two year,No,Yes,No
+44,46.548624381640934,Two year,Fiber optic,No,No
+25,96.38777763959098,Two year,No,Yes,No
+17,88.21393302350856,Month-to-month,No,Yes,Yes
+13,109.33476658954316,One year,DSL,No,No
+25,32.42232962903513,Month-to-month,No,Yes,No
+68,54.9261253926815,Month-to-month,DSL,No,No
+10,78.43538686808358,Month-to-month,DSL,Yes,Yes
+67,42.23137450676901,One year,DSL,No,No
+18,89.2506231146395,Month-to-month,DSL,Yes,Yes
+34,106.73881261678996,Month-to-month,No,Yes,Yes
+8,52.499260833179555,Two year,Fiber optic,Yes,No
+40,71.157758206811,Month-to-month,Fiber optic,Yes,No
+42,113.6685607024335,Month-to-month,Fiber optic,Yes,Yes
+41,120.0,Month-to-month,No,No,Yes
+6,92.37403753181212,Two year,DSL,Yes,No
+52,87.80287519580827,One year,Fiber optic,No,Yes
+26,44.38790395945264,Month-to-month,No,No,Yes
+64,80.77628201373523,Two year,DSL,No,No
+59,86.70462522324995,Two year,Fiber optic,Yes,No
+56,63.68889524316863,Month-to-month,DSL,Yes,Yes
+59,52.15671236333013,One year,Fiber optic,Yes,No
+70,31.56106979569435,One year,Fiber optic,No,No
+33,20.0,One year,Fiber optic,Yes,No
+53,20.0,Month-to-month,DSL,Yes,No
+22,87.38327718601785,Two year,No,No,No
+21,74.43097975680331,One year,DSL,No,No
+70,55.485666053767105,Month-to-month,Fiber optic,No,Yes
+70,60.05631106826083,Month-to-month,DSL,No,Yes
+4,76.31411624591453,Month-to-month,No,No,Yes
+62,65.06310786974217,Month-to-month,DSL,No,No
+62,29.783404599885152,One year,No,Yes,No
+24,97.39000660822899,Month-to-month,No,No,Yes
+55,79.12378512009428,Month-to-month,DSL,Yes,Yes
+9,77.97695439441544,One year,Fiber optic,Yes,No
+3,95.12688110075118,Month-to-month,No,Yes,Yes
+31,45.59063931820977,Two year,DSL,No,No
+40,106.41194313177526,Month-to-month,No,Yes,Yes
+36,65.79871444173286,Month-to-month,Fiber optic,No,No
+24,96.65796640992625,Month-to-month,DSL,No,Yes
+6,92.03347100462963,Month-to-month,DSL,Yes,Yes
+66,38.83594515992333,Month-to-month,DSL,No,No
+4,85.08701214742408,One year,Fiber optic,Yes,No
+6,79.78824012540056,Two year,No,Yes,No
+51,70.90934972483026,Month-to-month,DSL,No,No
+62,67.16884749893856,One year,No,Yes,No
+57,67.42320250846625,One year,No,Yes,No
+66,94.38068276931986,Two year,Fiber optic,Yes,No
+8,87.3373154137453,Month-to-month,DSL,No,Yes
+26,70.91436550796995,Month-to-month,No,Yes,Yes
+51,25.241915605858757,Month-to-month,DSL,No,Yes
+45,84.83330242250855,One year,DSL,No,No
+44,91.70840857533338,Two year,Fiber optic,Yes,No
+5,120.0,Month-to-month,DSL,Yes,Yes
+70,102.26299189315114,Month-to-month,DSL,No,Yes
+26,20.0,Two year,No,No,No
+68,72.35288197055928,Two year,Fiber optic,Yes,No
+19,120.0,Two year,DSL,Yes,No
+20,88.70646570704912,One year,No,No,Yes
+12,79.85956481119626,Month-to-month,Fiber optic,No,Yes
+47,97.00685976745707,One year,Fiber optic,No,No
+1,51.32865415027591,One year,No,No,No
+14,84.34269989882368,Month-to-month,No,No,Yes
+64,62.48595883024269,One year,No,Yes,No
+38,69.41129542568576,One year,No,No,No
+37,94.85363547085319,Month-to-month,No,No,Yes
+11,42.19860692523456,One year,DSL,Yes,No
+3,108.63947421405814,One year,DSL,Yes,No
+33,57.3156411674337,Two year,Fiber optic,No,No
+6,77.81988499451222,Month-to-month,DSL,No,No
+50,27.98476119175171,Month-to-month,DSL,Yes,No
+10,91.59511872614172,One year,DSL,No,Yes
+5,113.39511807839733,Month-to-month,No,No,Yes
+23,54.56075352345559,One year,Fiber optic,Yes,No
+10,36.693298404712,One year,Fiber optic,No,No
+44,78.33949194228126,Month-to-month,Fiber optic,Yes,Yes
+2,113.64431934975228,One year,Fiber optic,Yes,No
+13,26.504303035572825,One year,DSL,Yes,No
+40,36.81075456314974,Month-to-month,DSL,Yes,No
+2,56.37431325065453,Two year,No,No,No
+65,45.389685264079134,Two year,Fiber optic,Yes,No
+63,45.48443600173014,One year,DSL,No,No
+17,20.0,One year,DSL,No,No
+9,87.67170842217602,Month-to-month,No,No,Yes
+15,80.16161508608906,Two year,No,No,No
+24,20.0,One year,No,No,No
+38,113.7158727986874,One year,DSL,Yes,No
+35,120.0,Two year,DSL,Yes,No
+49,47.47283350659657,Month-to-month,No,Yes,No
+69,104.99645772931018,Two year,Fiber optic,Yes,No
+62,52.81006585027162,Month-to-month,No,No,Yes
+60,75.43349530633182,Month-to-month,No,Yes,No
+50,44.92713594937273,Month-to-month,No,No,No
+9,120.0,Two year,No,No,Yes
+34,61.11948318010306,Two year,DSL,Yes,No
+35,73.79347068470386,One year,Fiber optic,Yes,No
+1,49.36187837608519,One year,No,Yes,No
+40,120.0,One year,Fiber optic,Yes,No
+64,120.0,Two year,Fiber optic,No,No
+22,118.92787543788822,Month-to-month,Fiber optic,No,Yes
+60,98.69321045042867,Month-to-month,No,Yes,Yes
+64,51.256313591978426,Month-to-month,DSL,No,Yes
+11,94.83550287887255,One year,No,No,Yes
+14,69.78871603225794,One year,Fiber optic,No,No
+60,109.37225865227896,Month-to-month,Fiber optic,Yes,No
+30,103.47706160096084,Month-to-month,DSL,No,Yes
+35,50.522032657722264,Two year,No,Yes,No
+37,98.43477408511649,Month-to-month,Fiber optic,Yes,Yes
+5,90.46103350131779,One year,DSL,No,Yes
+26,20.0,Two year,Fiber optic,No,No
+62,94.02809918888387,Month-to-month,DSL,Yes,Yes
+4,57.04612634079382,Month-to-month,DSL,No,Yes
+42,43.4187263700498,One year,No,No,No
+18,44.70218187118772,Two year,Fiber optic,Yes,No
+40,65.94271313103906,One year,No,Yes,No
+39,84.4017874026005,Two year,Fiber optic,Yes,No
+14,29.03613933423459,Month-to-month,No,Yes,Yes
+32,75.69543508637393,One year,Fiber optic,No,No
+51,87.30274198579215,One year,No,No,No
+38,120.0,Two year,DSL,Yes,No
+23,37.6992949232461,Month-to-month,Fiber optic,Yes,No
+63,59.51163439666589,Two year,Fiber optic,Yes,No
+15,77.84988918089437,One year,DSL,No,No
+25,104.42227990574818,Month-to-month,No,Yes,Yes
+17,60.87328356484558,Month-to-month,Fiber optic,No,No
+66,105.95924115973153,Two year,Fiber optic,Yes,No
+53,20.0,Month-to-month,No,Yes,No
+51,32.399554206343424,Month-to-month,DSL,Yes,No
+39,80.45933033002662,Month-to-month,No,No,Yes
+51,27.675265057363745,Two year,No,No,No
+70,34.7658841969985,One year,No,No,No
+6,54.16669407262182,One year,Fiber optic,Yes,No
+67,93.14316975747472,Month-to-month,DSL,No,Yes
+7,20.0,One year,DSL,No,No
+51,75.10895086487183,One year,No,Yes,No
+42,100.98891841458418,Two year,Fiber optic,Yes,No
+64,64.15164374713125,Two year,No,No,No
+15,58.9350931122238,Month-to-month,Fiber optic,No,No
+29,82.05313847675721,One year,Fiber optic,No,No
+33,64.2366684183568,Month-to-month,Fiber optic,No,No
+27,111.7149934372224,One year,Fiber optic,Yes,No
+36,36.65760963596695,Month-to-month,DSL,Yes,No
+29,68.45067534504746,Month-to-month,Fiber optic,Yes,No
+38,76.17059124882053,Month-to-month,Fiber optic,No,Yes
+57,58.64637844460621,One year,No,No,No
+27,20.0,Month-to-month,No,Yes,Yes
+55,65.17285275852421,One year,DSL,Yes,No
+33,97.00530960737399,Month-to-month,No,No,Yes
+68,93.34327558378052,Month-to-month,Fiber optic,No,Yes
+66,80.64335446510599,One year,No,Yes,No
+10,37.0641292495233,Month-to-month,DSL,Yes,Yes
+5,81.8592838737545,Month-to-month,No,Yes,Yes
+38,52.79686535373286,One year,No,No,No
+13,80.60448717846,Month-to-month,DSL,No,Yes
+31,73.64515034205147,Month-to-month,DSL,No,No
+47,40.70874186149885,Month-to-month,Fiber optic,No,Yes
+52,43.2263248192929,Two year,No,No,No
+56,80.65067363264549,One year,Fiber optic,No,No
+15,63.36660714134495,One year,No,Yes,No
+29,44.791557080286125,One year,No,Yes,No
+8,42.31509430819501,Month-to-month,Fiber optic,No,Yes
+5,60.88507456041352,Month-to-month,No,Yes,Yes
+29,117.0431438415463,One year,No,No,No
+47,54.21765903364123,Month-to-month,No,Yes,No
+68,69.57941385227234,Month-to-month,DSL,No,No
+45,73.0493286306853,Month-to-month,Fiber optic,Yes,No
+2,36.06920825524171,Month-to-month,DSL,Yes,Yes
+27,20.0,Two year,Fiber optic,No,No
+36,39.20077795792807,Month-to-month,Fiber optic,No,Yes
+36,77.4123213341891,One year,No,Yes,No
+26,72.61993173746228,Month-to-month,Fiber optic,Yes,No
+43,91.07219707453196,Two year,DSL,No,No
+27,72.9024968487735,Month-to-month,DSL,Yes,No
+69,66.7135212559239,Month-to-month,DSL,No,No
+20,51.87963175224618,One year,Fiber optic,No,No
+11,96.53820369588078,One year,DSL,Yes,No
+38,42.4245958383785,Month-to-month,Fiber optic,No,No
+6,36.688014481119374,Month-to-month,DSL,Yes,Yes
+23,87.0116655216431,Month-to-month,DSL,Yes,Yes
+47,30.00528068039035,Month-to-month,Fiber optic,No,No
+46,120.0,Month-to-month,DSL,Yes,Yes
+12,72.3998014167743,Month-to-month,No,No,Yes
+13,80.43718348974656,Month-to-month,Fiber optic,No,Yes
+62,45.74740526429839,Month-to-month,Fiber optic,No,No
+60,60.54205467275361,One year,Fiber optic,Yes,No
+43,57.197286493529376,Two year,No,No,No
+68,53.74495036994075,One year,Fiber optic,Yes,No
+5,88.98885254529479,Month-to-month,DSL,No,Yes
+37,56.512718853241566,Month-to-month,DSL,No,No
+31,100.52503687252545,Two year,DSL,No,No
+9,120.0,Month-to-month,Fiber optic,Yes,Yes
+51,61.13376279560353,Month-to-month,DSL,Yes,No
+29,74.56946540729872,One year,Fiber optic,No,No
+40,81.38446171496523,One year,DSL,No,No
+41,120.0,One year,No,Yes,No
+11,67.52056644885434,Month-to-month,No,Yes,No
+23,45.12949241024912,Month-to-month,No,Yes,Yes
+1,32.00978483122887,Two year,No,No,No
+46,68.26048157703298,Month-to-month,Fiber optic,Yes,No
+21,56.54859342838353,One year,DSL,No,No
+36,120.0,One year,No,Yes,No
+54,120.0,One year,Fiber optic,No,No
+57,38.96881516229206,Month-to-month,No,No,Yes
+1,48.677196893524645,Month-to-month,No,No,Yes
+63,72.21310323660659,One year,Fiber optic,Yes,No
+54,111.91679267676288,Two year,Fiber optic,Yes,No
+55,71.71039409113153,Two year,DSL,Yes,No
+40,50.5827808603586,Month-to-month,DSL,No,No
+15,68.23354570291826,Month-to-month,No,No,No
+21,51.145454083118594,Two year,No,Yes,No
+47,88.07431628318446,One year,DSL,No,No
+53,48.72898865005885,Two year,DSL,No,No
+9,54.68691842719099,Month-to-month,Fiber optic,No,Yes
+52,104.85801440368289,One year,DSL,Yes,No
+57,46.94905158057784,One year,DSL,No,No
+26,26.61615902319513,One year,No,Yes,No
+41,72.84981254068914,Month-to-month,DSL,Yes,No
+35,59.18579787386212,Month-to-month,No,Yes,No
+63,85.34246502789861,One year,DSL,Yes,No
+25,79.52415804193271,Month-to-month,Fiber optic,Yes,No
+38,69.04244516069915,Month-to-month,DSL,No,Yes
+2,68.16869723590013,Two year,DSL,Yes,No
+7,47.92424652031495,Month-to-month,DSL,Yes,Yes
+34,72.50041212979728,Two year,No,Yes,No
+17,96.43854344298306,Month-to-month,Fiber optic,No,Yes
+43,40.796597758015714,One year,DSL,No,No
+59,69.83807870915396,Two year,No,No,No
+51,101.15166267203836,Month-to-month,Fiber optic,No,Yes
+54,85.16272279650097,Month-to-month,No,Yes,Yes
+24,109.2841868905214,Month-to-month,No,Yes,Yes
+25,52.95573010496996,Month-to-month,Fiber optic,No,No
+71,20.0,One year,DSL,No,No
+52,76.01955411867061,Two year,No,No,No
+70,80.87712445079455,Month-to-month,No,No,Yes
+33,111.05265863418026,Month-to-month,DSL,Yes,Yes
+49,105.64437204120952,Month-to-month,DSL,No,Yes
+29,86.10230869037385,One year,Fiber optic,No,No
+63,92.96170642511301,Month-to-month,Fiber optic,No,Yes
+22,64.24535625380082,One year,Fiber optic,No,No
+26,33.4265616604235,One year,DSL,No,No
+28,73.5316365214273,One year,No,No,No
+49,99.47720390883332,Month-to-month,No,No,Yes
+71,89.69082609485645,One year,Fiber optic,Yes,No
+49,95.01422017478095,Month-to-month,DSL,Yes,Yes
+20,57.16732938859744,Month-to-month,No,Yes,Yes
+63,62.03359485944729,Two year,Fiber optic,Yes,No
+61,84.5027646434381,One year,No,Yes,No
+49,53.60477816473737,Month-to-month,No,Yes,No
+71,54.52848790200993,Month-to-month,DSL,No,No
+1,78.93946709132355,Month-to-month,DSL,No,Yes
+13,92.82714229470723,Month-to-month,No,Yes,Yes
+51,64.01413980011773,Month-to-month,Fiber optic,No,Yes
+56,35.10431616839084,Month-to-month,DSL,Yes,No
+62,47.9258825487151,Month-to-month,No,No,Yes
+32,76.11016254679295,One year,DSL,No,No
+30,75.74562891597894,One year,DSL,No,No
+29,77.23714412966044,One year,DSL,No,No
+49,85.6388587178727,Month-to-month,No,No,Yes
+45,70.1743167562735,Two year,Fiber optic,No,No
+30,77.95168134520935,Two year,Fiber optic,Yes,No
+16,68.649195315134,Two year,Fiber optic,Yes,No
+40,104.46200448788316,Two year,DSL,No,No
+19,112.97026093652505,Two year,No,Yes,No
+18,34.32966152859896,One year,DSL,No,No
+1,62.3424417369324,Month-to-month,Fiber optic,Yes,Yes
+47,70.98173474622122,One year,Fiber optic,No,No
+66,61.99255863957037,One year,No,Yes,No
+38,120.0,One year,DSL,No,No
+51,76.71865834269204,One year,Fiber optic,Yes,No
+63,45.838845188489685,Month-to-month,No,No,Yes
+4,87.89327018682013,Month-to-month,DSL,Yes,Yes
+1,78.12923616538578,Two year,DSL,No,No
+8,79.12578758660266,One year,Fiber optic,No,No
+29,120.0,One year,Fiber optic,No,No
+55,80.52355527264427,Month-to-month,DSL,Yes,Yes
+3,60.89015428378012,Month-to-month,DSL,Yes,Yes
+32,20.0,Two year,Fiber optic,Yes,No
+10,65.03802945569464,One year,DSL,No,No
+34,109.17909751981566,One year,Fiber optic,Yes,No
+55,67.26492641331438,Month-to-month,DSL,No,Yes
+32,20.0,One year,Fiber optic,Yes,No
+50,55.0491282342266,Month-to-month,No,Yes,No
+7,99.78065616738377,One year,Fiber optic,Yes,No
+8,86.37451523686045,Month-to-month,Fiber optic,Yes,Yes
+65,44.80357310467794,Month-to-month,No,No,Yes
+57,53.041456708027546,One year,DSL,Yes,No
+67,57.678740226927495,Two year,No,Yes,No
+59,50.118586844112095,Month-to-month,Fiber optic,No,No
+54,20.0,Two year,DSL,No,No
+67,92.90773301859568,Month-to-month,No,Yes,Yes
+51,107.71179870067279,Month-to-month,DSL,Yes,Yes
+8,24.44653168105779,Month-to-month,DSL,No,Yes
+34,107.31558797758944,Month-to-month,No,No,Yes
+35,66.90930395808353,One year,DSL,No,No
+32,106.75397044503623,Month-to-month,No,Yes,Yes
